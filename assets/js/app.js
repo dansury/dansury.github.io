@@ -55,7 +55,7 @@
       btn.appendChild(main);
 
       var meta = el('span', 'project__meta');
-      var stKey = p.status === 'prod' ? 'st.prod' : p.status === 'beta' ? 'st.beta' : p.status === 'closedBeta' ? 'st.closedBeta' : 'st.pub';
+      var stKey = p.status === 'development' ? 'st.development' : p.status === 'prod' ? 'st.prod' : p.status === 'beta' ? 'st.beta' : p.status === 'closedBeta' ? 'st.closedBeta' : 'st.pub';
       var badge = el('span', 'badge ' + (p.status === 'prod' ? 'badge--live' : ''), t(stKey));
       meta.appendChild(badge);
       if (p.priv) meta.appendChild(el('span', 'badge badge--closed', t('p.private')));
