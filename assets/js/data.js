@@ -117,28 +117,29 @@ window.SITE = (function () {
       "live": null,
       "liveLabel": null,
       "tech": [
-        "HTML / JavaScript (прототип)",
-        "BMAD",
-        "GitHub Spec Kit",
+        "HTML / JavaScript (prototype)",
         "Python / FastAPI (target)",
-        "Hermes Agent / MCP (target)",
-        "PostgreSQL / GenRouter (target)"
+        "Telegram Bot API / aiogram (target)",
+        "Hermes Agent / MCP Server (target)",
+        "GenRouter / LLM / STT (target)",
+        "PostgreSQL / SQLAlchemy / Alembic (target)",
+        "BMAD"
       ],
       "ru": {
         "name": "GenPlan — Agent-first, AI-first CRM",
-        "tag": "ИИ-агенты работают с CRM, человек контролирует результат",
-        "problem": "Традиционные CRM требуют постоянного ручного ввода данных. Сотрудники тратят время на заполнение карточек, постановку задач и перенос договорённостей из переписок и созвонов.",
-        "solution": "В GenPlan основным интерфейсом взаимодействия становятся голосовые сообщения и диалог с ИИ. Лиды, задачи и договорённости формируются из сообщений и расшифровок встреч. CRM становится преимущественно управленческим дашбордом, хранилищем данных и бизнес-логики компании. Три уровня помощников Hermes Agent: Personal — персональный контекст, клиенты и задачи сотрудника; Crew — координация команды, обработка результатов встреч и контроль договорённостей; Corporate — корпоративные знания, бизнес-процессы и поддержка управления компанией. Сейчас — HTML-прототип, серверная агентная архитектура проектируется.",
-        "audience": "Франчайзинговые сети, управляющие компании и распределённые команды.",
-        "value": "Цель — сократить ручной ввод данных, сохранить корпоративные знания, координировать сотрудников, обучать франчайзи и централизованно предоставлять маркетинговые материалы."
+        "tag": "Корпоративный контекст как основа AI-first управления компанией",
+        "problem": "Договорённости теряются в созвонах и переписках, знания разрознены между отделами, а CRM требует ручного ввода.",
+        "solution": "Лиды и задачи формируются из голосовых сообщений и расшифровок встреч. CRM служит управленческим дашбордом и хранилищем бизнес-логики, с которой работают три уровня Hermes Agent: Personal, Crew и Corporate. Сейчас — HTML-прототип.",
+        "audience": "Франчайзинговые сети, распределённые команды и компании, переходящие к AI-first модели управления.",
+        "value": "Единый корпоративный контекст позволяет обмениваться знаниями между отделами и подключать ИИ к управлению, развитию и стратегии компании. Минимум ручного ввода, обучение и маркетинговая поддержка франчайзи в одной системе."
       },
       "en": {
         "name": "GenPlan — Agent-first, AI-first CRM",
-        "tag": "AI agents operate the CRM; people oversee the results",
-        "problem": "Traditional CRMs require constant manual data entry. Employees spend time filling out records, creating tasks and transferring commitments from chats and calls.",
-        "solution": "GenPlan makes voice messages and AI dialogue the primary interface. Leads, tasks and commitments are derived from messages and meeting transcripts. The CRM serves primarily as a management dashboard, data repository and business logic layer. Hermes Agent assistants operate at three levels: Personal — individual context, customers and tasks; Crew — team coordination, meeting outcomes and commitment tracking; Corporate — company knowledge, business processes and management support. Currently an HTML prototype; the server-side agent architecture is being designed.",
-        "audience": "Franchise networks, management companies and distributed teams.",
-        "value": "The goal is to reduce manual data entry, preserve company knowledge, coordinate staff, train franchisees and provide marketing materials centrally."
+        "tag": "Company-wide context as the foundation for AI-first management",
+        "problem": "Commitments get lost in calls and chats, knowledge is siloed across departments, and CRM requires manual data entry.",
+        "solution": "Leads and tasks are derived from voice messages and meeting transcripts. The CRM serves as a management dashboard and business logic repository, accessed by three Hermes Agent levels: Personal, Crew and Corporate. Currently an HTML prototype.",
+        "audience": "Franchise networks, distributed teams and companies transitioning to AI-first management.",
+        "value": "Shared corporate context enables knowledge exchange across departments and lets AI support management, business development and strategy. Minimal manual input, franchisee training and marketing support in one system."
       }
     },
     {
