@@ -125,20 +125,20 @@ window.SITE = (function () {
         "PostgreSQL / GenRouter (target)"
       ],
       "ru": {
-        "name": "GenPlan — CRM с ИИ-агентами для франчайзи",
-        "tag": "Продажи, управление командой, обучение и маркетинг в единой рабочей среде",
-        "problem": "Договорённости, задачи и клиентские данные распределены между чатами, встречами и CRM. Франчайзи приходится отдельно искать учебные и маркетинговые материалы.",
-        "solution": "Проектирую CRM с веб-интерфейсом и Telegram, личными, командными и корпоративными Аринами на Hermes Agent. Бизнес-требования уточняются на кликабельном HTML-мокапе; дальнейшая реализация — по спецификациям BMAD и Spec Kit. Сейчас — прототип, серверная агентная архитектура проектируется.",
-        "audience": "Франчайзи GENLA, их сотрудники, лаборатории и головная организация.",
-        "value": "Цель — сократить ручной ввод, сохранить договорённости и обеспечить единый доступ к задачам, обучению и маркетинговым материалам с разграничением данных."
+        "name": "GenPlan — Agent-first, AI-first CRM",
+        "tag": "ИИ-агенты работают с CRM, человек контролирует результат",
+        "problem": "Традиционные CRM требуют постоянного ручного ввода данных. Сотрудники тратят время на заполнение карточек, постановку задач и перенос договорённостей из переписок и созвонов.",
+        "solution": "В GenPlan основным интерфейсом взаимодействия становятся голосовые сообщения и диалог с ИИ. Лиды, задачи и договорённости формируются из сообщений и расшифровок встреч. CRM становится преимущественно управленческим дашбордом, хранилищем данных и бизнес-логики компании. Три уровня помощников Hermes Agent: Personal — персональный контекст, клиенты и задачи сотрудника; Crew — координация команды, обработка результатов встреч и контроль договорённостей; Corporate — корпоративные знания, бизнес-процессы и поддержка управления компанией. Сейчас — HTML-прототип, серверная агентная архитектура проектируется.",
+        "audience": "Франчайзинговые сети, управляющие компании и распределённые команды.",
+        "value": "Цель — сократить ручной ввод данных, сохранить корпоративные знания, координировать сотрудников, обучать франчайзи и централизованно предоставлять маркетинговые материалы."
       },
       "en": {
-        "name": "GenPlan — AI-agent CRM for franchisees",
-        "tag": "Sales, team management, training and marketing in one workspace",
-        "problem": "Commitments, tasks and customer data are spread across chats, meetings and CRM. Franchisees must look elsewhere for training and marketing materials.",
-        "solution": "I am designing a CRM with a web interface and Telegram, plus personal, team and corporate Arina agents powered by Hermes Agent. Business requirements are refined against a clickable HTML mockup; implementation follows BMAD and Spec Kit specifications. Currently a prototype; the server-side agent architecture is being designed.",
-        "audience": "GENLA franchisees, their employees, labs and headquarters.",
-        "value": "The goal is to reduce manual input, preserve commitments and unify access to tasks, training and marketing materials while separating access to data."
+        "name": "GenPlan — Agent-first, AI-first CRM",
+        "tag": "AI agents operate the CRM; people oversee the results",
+        "problem": "Traditional CRMs require constant manual data entry. Employees spend time filling out records, creating tasks and transferring commitments from chats and calls.",
+        "solution": "GenPlan makes voice messages and AI dialogue the primary interface. Leads, tasks and commitments are derived from messages and meeting transcripts. The CRM serves primarily as a management dashboard, data repository and business logic layer. Hermes Agent assistants operate at three levels: Personal — individual context, customers and tasks; Crew — team coordination, meeting outcomes and commitment tracking; Corporate — company knowledge, business processes and management support. Currently an HTML prototype; the server-side agent architecture is being designed.",
+        "audience": "Franchise networks, management companies and distributed teams.",
+        "value": "The goal is to reduce manual data entry, preserve company knowledge, coordinate staff, train franchisees and provide marketing materials centrally."
       }
     },
     {
