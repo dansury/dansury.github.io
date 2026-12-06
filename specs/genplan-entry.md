@@ -5,3 +5,7 @@ Add GenPlan as the first project in the RU/EN portfolio, with the existing probl
 ## Positioning revision
 
 Use Agent-first, AI-first CRM positioning in both languages and fallback. Present voice messages and meeting transcripts as the intended primary input for leads, tasks and commitments; CRM as a management dashboard, data repository and business logic layer. Name Hermes Agent levels Personal, Crew and Corporate, without internal assistant names. Keep franchisee training and marketing materials as intended business outcomes, and explicitly distinguish the HTML prototype from the target server architecture. Do not claim deployed functionality.
+
+## Corporate context positioning
+
+Keep the project card concise. Make company-wide context the central value: authorized cross-department knowledge exchange and AI-assisted management, development and strategy. Mention the three Hermes levels without individual explanations. Include Telegram Bot API/aiogram, MCP Server, GenRouter, LLM/STT and PostgreSQL/SQLAlchemy/Alembic as target technologies, and BMAD as method. Omit Spec Kit from this card's technology list; it remains part of the shared portfolio process. Retain the prototype and development status; describe the intended target product without claiming deployment.
