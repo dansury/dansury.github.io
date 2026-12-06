@@ -11,7 +11,7 @@ window.SITE = (function () {
       'hero.t1': 'Проектирую', 'hero.t2': 'и собираю', 'hero.t3': 'продукты целиком',
       'hero.lede': 'От разговора с заказчиком до работающего сервиса в его контуре. Требования, спецификация, код, деплой, сопровождение.',
       'hero.cta1': 'Смотреть проекты', 'hero.cta2': 'LinkedIn',
-      'facts.k1': 'продуктов в портфолио',
+      'facts.k1': 'проектов в портфолио',
       'facts.k2': 'операционная рутина: максимальное сокращение',
       'facts.k3': 'от идеи до деплоя — доработка без релиза',
       'facts.k4': 'технологии в стеке',
@@ -37,16 +37,16 @@ window.SITE = (function () {
       'p.stack': 'Технологии',
       'p.repo': 'Репозиторий', 'p.repoPrivate': 'Репозиторий (закрыт)', 'p.private': 'код закрыт',
       'p.pages': 'Страница проекта',
-      'st.prod': 'в продакшене', 'st.beta': 'открытая бета', 'st.closedBeta': 'закрытая бета', 'st.pub': 'опубликовано'
+      'st.prod': 'в продакшене', 'st.beta': 'открытая бета', 'st.closedBeta': 'закрытая бета', 'st.pub': 'опубликовано', 'st.development': 'в разработке'
     },
     en: {
       'nav.name': 'Yana Paulenka',
       'nav.method': 'Method', 'nav.work': 'Work', 'nav.stack': 'Stack', 'nav.contact': 'Contact',
       'hero.eyebrow': 'Product engineering · AI services · 2024—2026',
       'hero.t1': 'I design', 'hero.t2': 'and build', 'hero.t3': 'whole products',
-      'hero.lede': 'From the first conversation with a client to a service running inside their own setup. Requirements, specification, code, deployment, support. Twelve products: AI bots, web services, a 1C-Bitrix module, deployment infrastructure.',
+      'hero.lede': 'From the first conversation with a client to a service running inside their own setup. Requirements, specification, code, deployment, support. Thirteen projects, including a CRM prototype, AI bots, web services, a 1C-Bitrix module and deployment infrastructure.',
       'hero.cta1': 'See the work', 'hero.cta2': 'LinkedIn',
-      'facts.k1': 'products shipped',
+      'facts.k1': 'projects in portfolio',
       'facts.k2': 'operational routine: largest cut achieved',
       'facts.k3': 'from idea to deploy — a change without a release',
       'facts.k4': 'technologies in the stack',
@@ -72,14 +72,14 @@ window.SITE = (function () {
       'p.stack': 'Tech',
       'p.repo': 'Repository', 'p.repoPrivate': 'Repository (private)', 'p.private': 'private code',
       'p.pages': 'Project page',
-      'st.prod': 'in production', 'st.beta': 'open beta', 'st.closedBeta': 'closed beta', 'st.pub': 'published'
+      'st.prod': 'in production', 'st.beta': 'open beta', 'st.closedBeta': 'closed beta', 'st.pub': 'published', 'st.development': 'in development'
     }
   };
 
   var facts = {
-    ru: [{ v: '12', k: 'facts.k1' }, { v: '5 ч → 1 мин', k: 'facts.k2' },
+    ru: [{ v: '13', k: 'facts.k1' }, { v: '5 ч → 1 мин', k: 'facts.k2' },
          { v: '5 мин', k: 'facts.k3' }, { v: '24', k: 'facts.k4' }],
-    en: [{ v: '12', k: 'facts.k1' }, { v: '6 h → 1 min', k: 'facts.k2' },
+    en: [{ v: '13', k: 'facts.k1' }, { v: '6 h → 1 min', k: 'facts.k2' },
          { v: '5 min', k: 'facts.k3' }, { v: '24', k: 'facts.k4' }]
   };
 
@@ -103,6 +103,44 @@ window.SITE = (function () {
   };
 
   var projects = [
+    {
+      "id": "genplan",
+      "cat": [
+        "ai",
+        "b2b",
+        "web"
+      ],
+      "year": "2026",
+      "status": "development",
+      "repo": "https://github.com/dansury/Genplan",
+      "priv": true,
+      "live": null,
+      "liveLabel": null,
+      "tech": [
+        "HTML / JavaScript (прототип)",
+        "BMAD",
+        "GitHub Spec Kit",
+        "Python / FastAPI (target)",
+        "Hermes Agent / MCP (target)",
+        "PostgreSQL / GenRouter (target)"
+      ],
+      "ru": {
+        "name": "GenPlan — CRM с ИИ-агентами для франчайзи",
+        "tag": "Продажи, управление командой, обучение и маркетинг в единой рабочей среде",
+        "problem": "Договорённости, задачи и клиентские данные распределены между чатами, встречами и CRM. Франчайзи приходится отдельно искать учебные и маркетинговые материалы.",
+        "solution": "Проектирую CRM с веб-интерфейсом и Telegram, личными, командными и корпоративными Аринами на Hermes Agent. Бизнес-требования уточняются на кликабельном HTML-мокапе; дальнейшая реализация — по спецификациям BMAD и Spec Kit. Сейчас — прототип, серверная агентная архитектура проектируется.",
+        "audience": "Франчайзи GENLA, их сотрудники, лаборатории и головная организация.",
+        "value": "Цель — сократить ручной ввод, сохранить договорённости и обеспечить единый доступ к задачам, обучению и маркетинговым материалам с разграничением данных."
+      },
+      "en": {
+        "name": "GenPlan — AI-agent CRM for franchisees",
+        "tag": "Sales, team management, training and marketing in one workspace",
+        "problem": "Commitments, tasks and customer data are spread across chats, meetings and CRM. Franchisees must look elsewhere for training and marketing materials.",
+        "solution": "I am designing a CRM with a web interface and Telegram, plus personal, team and corporate Arina agents powered by Hermes Agent. Business requirements are refined against a clickable HTML mockup; implementation follows BMAD and Spec Kit specifications. Currently a prototype; the server-side agent architecture is being designed.",
+        "audience": "GENLA franchisees, their employees, labs and headquarters.",
+        "value": "The goal is to reduce manual input, preserve commitments and unify access to tasks, training and marketing materials while separating access to data."
+      }
+    },
     {
       id: 'hermes-genrouter', cat: ['ai', 'infra'], year: '2026', status: 'pub',
       repo: 'https://github.com/dansury/hermes-genrouter-plugin', priv: false,
